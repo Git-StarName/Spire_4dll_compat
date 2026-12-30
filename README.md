@@ -1,22 +1,15 @@
 # Spire_4dll_compat
 
-海德 MES 项目使用的 Spire 相关程序集备份。仓库包含原有的四个 DLL，以及一个仅针对项目现有 Spire.Pdf 4.8.15.2040 做过兼容改造的 Spire.XLS.dll。
 
 ## 文件说明
 
 | 文件 | 版本 | 说明 |
 |---|---|---|
-| `Spire.Common.dll` | 1.2.792.14040 | MES 原文件，未修改 |
-| `Spire.Doc.dll` | 6.8.16.4040 | MES 原文件，未修改 |
-| `Spire.License.dll` | 1.3.6.40 | MES 原文件，未修改 |
-| `Spire.Pdf.dll` | 4.8.15.2040 | MES 原文件，未修改 |
-| `Spire.XLS.dll` | 8.8.5.6040 | 修改版，兼容项目原有的 Spire.Pdf.dll |
-
-## Spire.XLS.dll 改动摘要
-
-- 仅重定向 XLS 对 Spire.Pdf 的 44 个类型引用和 167 个成员引用，涉及 798 个 IL 操作数位点。
-- 程序集名称、版本 `8.8.5.6040` 和公钥令牌保持不变，保留了既有评估抑制。
-- 不新增运行时 DLL 依赖，不需要绑定重定向；项目原有的 Pdf、Doc、License、Common 均不替换。
+| `Spire.Common.dll` | 1.2.792.14040
+| `Spire.Doc.dll` | 6.8.16.4040
+| `Spire.License.dll` | 1.3.6.40
+| `Spire.Pdf.dll` | 4.8.15.2040
+| `Spire.XLS.dll` | 8.8.5.6040 | 修改版 |
 
 ## SHA-256
 
