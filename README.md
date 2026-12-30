@@ -1,15 +1,17 @@
 # Spire_4dll_compat
-
+Spire组件修改版，去除限制
+配套使用，Spire不可单独拿一个dll出来使用，会提示找不到xxxx
+又因为Spire内部方法名为混淆状态，即使有相同版本，也会因为找不到方法名导致报错
 
 ## 文件说明
 
-| 文件 | 版本 | 说明 |
-|---|---|---|
+| 文件 | 版本 |
+|---|---|
 | `Spire.Common.dll` | 1.2.792.14040
 | `Spire.Doc.dll` | 6.8.16.4040
 | `Spire.License.dll` | 1.3.6.40
 | `Spire.Pdf.dll` | 4.8.15.2040
-| `Spire.XLS.dll` | 8.8.5.6040 | 修改版 |
+| `Spire.XLS.dll` | 8.8.5.6040
 
 ## SHA-256
 
